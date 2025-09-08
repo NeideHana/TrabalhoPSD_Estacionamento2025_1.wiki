@@ -4,7 +4,7 @@
 **Discentes:**  Bruna Teodoro 12311BSI323
                 Neide Hanaoka 12321BSI223
                 Vinícius da Silva 12321BSI228
-                Vitoria
+                Vitória Gabrielly Souza Vieira 12311BSI204
 
 
 
