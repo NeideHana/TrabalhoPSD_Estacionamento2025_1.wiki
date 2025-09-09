@@ -56,7 +56,7 @@ O acompanhamento das tarefas foi feito no **Jira Software**, onde foram criados 
 
 ---
 
-## Métricas do Projeto
+
 
 
 
