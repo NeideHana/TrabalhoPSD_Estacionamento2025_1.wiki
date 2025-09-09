@@ -62,7 +62,3 @@ O acompanhamento das tarefas foi feito no **Jira Software**, onde foram criados 
 
 ---
 
-## Observações Finais
-- O uso do Jira permitiu acompanhar a evolução do projeto de forma transparente.  
-- Os relatórios de Sprint Reviews foram fundamentais para validar as entregas com a professora (cliente).  
-- As métricas coletadas (Burndown, Velocity) ajudaram a identificar gargalos e ajustar o planejamento das próximas sprints.  
