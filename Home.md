@@ -42,6 +42,7 @@ O sistema contempla diferentes modalidades de clientes:
 *inserir aqui imagens ou capturas de tela do sistema*  
 
 <img width="1000" height="652" alt="Patio1" src="https://github.com/user-attachments/assets/d5cb0ec0-e9b0-4842-a239-163996021b10" />
+<img width="500" height="325" alt="entrada-saida " src="https://github.com/user-attachments/assets/19010926-fb25-468d-a336-07d95384561d" />
 
 ![Tela Inicial](link-da-imagem-tela-inicial.png)
 ![Tela de Relatórios](link-da-imagem-tela-relatorios.png)
