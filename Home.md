@@ -43,7 +43,7 @@ O sistema contempla diferentes modalidades de clientes:
 
 <img width="1000" height="652" alt="Patio1" src="https://github.com/user-attachments/assets/d5cb0ec0-e9b0-4842-a239-163996021b10" />
 <img width="1000" height="668" alt="Patio2" src="https://github.com/user-attachments/assets/5a4fef85-f9d8-48d2-a932-170b62ef50a1" />
-<img width="500" height="325" alt="entrada-saida " src="https://github.com/user-attachments/assets/19010926-fb25-468d-a336-07d95384561d" />
+<img width="1000" height="650" alt="entrada-saida" src="https://github.com/user-attachments/assets/c3bbe6fe-e342-4eee-9cc7-078234f44bd3" />
 <img width="840" height="540" alt="cadastroCliente" src="https://github.com/user-attachments/assets/4e2c123a-7dd0-4488-ab27-b2b6e0ff312f" />
 <img width="1000" height="653" alt="relatorios" src="https://github.com/user-attachments/assets/285be71e-ca1c-4db1-a3e2-364afd7277c3" />
 <img width="1000" height="660" alt="administrativo" src="https://github.com/user-attachments/assets/e5d10bdf-00b5-4325-9c97-241896c9a7a7" />
