@@ -13,7 +13,7 @@ O **Sistema de Estacionamento Inteligente** é um software desenvolvido para **g
 O programa permite registrar o fluxo de clientes, calcular automaticamente o valor a ser pago de acordo com o tipo de contrato e acompanhar os resultados administrativos por parte do Administrador.  
 Com isso, o sistema oferece uma gestão **rápida, organizada e confiável**, reduzindo erros manuais e facilitando a vida tanto do usuário quanto do administrador.
 
-
+---
 
 ## Motivação
 A escolha pelo desenvolvimento deste sistema surgiu da necessidade de **automatizar a gestão de estacionamentos**, um processo que ainda é feito de forma manual em muitos lugares. 
@@ -27,6 +27,7 @@ A motivação principal foi:
 
 O tema escolhido reflete situações comuns no cotidiano, o que possibilita relacionar os conceitos estudados em sala de aula com sua aplicação prática no desenvolvimento de um software real.
 
+---
 
 ## Tipos de Clientes Atendidos
 O sistema contempla diferentes modalidades de clientes:  
@@ -35,6 +36,7 @@ O sistema contempla diferentes modalidades de clientes:
 - **Semanalistas:** possuem acesso por períodos semanais pré-definidos.  
 - **Mensalistas:** contratam um plano mensal com acesso ilimitado.  
 
+---
 
 ## Exemplos Visuais (Opcional)
 *inserir aqui imagens ou capturas de tela do sistema*  
