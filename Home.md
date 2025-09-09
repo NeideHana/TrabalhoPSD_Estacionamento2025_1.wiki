@@ -41,7 +41,7 @@ O sistema contempla diferentes modalidades de clientes:
 ## Exemplos Visuais (Opcional)
 *inserir aqui imagens ou capturas de tela do sistema*  
 
-<img width="1521" height="1200" alt="Captura de tela 2025-09-09 202729" src="https://github.com/user-attachments/assets/4070c8b6-2ebb-4fa6-be60-35846d42ff93" />
+<img width="900" height="1200" alt="Captura de tela 2025-09-09 202729" src="https://github.com/user-attachments/assets/4070c8b6-2ebb-4fa6-be60-35846d42ff93" />
 ![Tela Inicial](link-da-imagem-tela-inicial.png)
 ![Tela de Relatórios](link-da-imagem-tela-relatorios.png)
 
