@@ -4,11 +4,14 @@
 O projeto foi desenvolvido utilizando a metodologia **Scrum**, com sprints de curta duração e reuniões de planejamento, review e retrospectiva ao final de cada ciclo E antes de cada novo Sprint fizemos uma Planning para iniciarmos o novo. 
 O acompanhamento das tarefas foi feito no **Jira Software**, onde foram criados épicos, histórias e subtarefas para organizar o trabalho da equipe.
 
+---
+
 ## Organização da Equipe
 - **Product Owner (PO):** [Neide Hanaoka]  
 - **Scrum Master:** [Vitória ]  
 - **Equipe de Desenvolvimento:** [Vinícius da Silva e Bruna Teodoro]  
 
+---
 
 
 ## Sprints Realizadas
@@ -51,7 +54,7 @@ O acompanhamento das tarefas foi feito no **Jira Software**, onde foram criados 
   - Finalização dos testes, Finalização do Relatório.  
 - **Status:**  Em andamento  
 
-
+---
 
 ## Métricas do Projeto
 
