@@ -23,6 +23,7 @@ As histórias foram levantadas a partir dos épicos definidos no Jira e represen
 - **PG03-13**: Como usuário, gostaria de saber quantas vagas estão disponíveis. 
 - **PG03-13**: Como usuário, gostaria de saber quantas vagas estão disponíveis.  
 
+---
 
 ## Requisitos Não Funcionais
    
