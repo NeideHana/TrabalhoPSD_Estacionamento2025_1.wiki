@@ -60,6 +60,7 @@ O acompanhamento das tarefas foi feito no **Jira Software**, onde foram criados 
 
 
 
+---
 
 ## Observações Finais
 - O uso do Jira permitiu acompanhar a evolução do projeto de forma transparente.  
