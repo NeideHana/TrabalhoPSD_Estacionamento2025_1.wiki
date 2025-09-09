@@ -31,7 +31,7 @@ O acompanhamento das tarefas foi feito no **Jira Software**, onde foram criados 
 - **Período:** [06/08/2025] a [15/08/2025]  
 - **Objetivo:** Implementação das funcionalidades de pagamento,  
 - **Entregas principais:**  
-  - Histórias   
+  - Histórias: PG03-15, PG03-06.  
   - Testes iniciais do módulo de pagamento.  
 - **Status:**  Concluído  
 
