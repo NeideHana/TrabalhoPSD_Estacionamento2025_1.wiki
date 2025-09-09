@@ -1,4 +1,4 @@
-
+![alt](url)
 # 🚗 Sistema de Estacionamento Inteligente 
 **Disciplina:** Processo de Desenvolvimento de Software – 2025/1 
 **Discentes:**  Bruna Teodoro 12311BSI323
@@ -41,7 +41,7 @@ O sistema contempla diferentes modalidades de clientes:
 ## Exemplos Visuais (Opcional)
 *inserir aqui imagens ou capturas de tela do sistema*  
 
-![Logo do Sistema](link-da-sua-logo.png)
+<img width="1521" height="992" alt="Captura de tela 2025-09-09 202729" src="https://github.com/user-attachments/assets/4070c8b6-2ebb-4fa6-be60-35846d42ff93" />
 ![Tela Inicial](link-da-imagem-tela-inicial.png)
 ![Tela de Relatórios](link-da-imagem-tela-relatorios.png)
 
