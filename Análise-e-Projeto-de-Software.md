@@ -128,6 +128,7 @@ Ponto de entrada para interação do usuário
 Coordena o carregamento de todos os componentes
 
 ## UML
+
 <img width="200" height="200" alt="DiagramaUML2" src="https://github.com/user-attachments/assets/fbd62dec-e32b-4e70-a5cb-44f7d781530e" />
 
 
