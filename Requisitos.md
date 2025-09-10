@@ -4,7 +4,7 @@
 
 As histórias foram levantadas a partir dos épicos definidos no Jira e representam as principais funcionalidades do sistema.
 
-##Épico e Histórias
+##**Épico e Histórias**
 
 ### Épico 1 – Pagamento
 
