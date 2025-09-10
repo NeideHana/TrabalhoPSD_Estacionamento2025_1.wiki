@@ -37,3 +37,22 @@ O acompanhamento das tarefas foi feito no **Jira Software**, onde foram criados 
 <img width="1058" height="553" alt="image" src="https://github.com/user-attachments/assets/22a74ffd-bba4-44c4-8441-cbdc79e06ce9" />
 
 
+**Diagrama de fluxo cumulativo**
+
+<img width="1059" height="508" alt="image" src="https://github.com/user-attachments/assets/0f3f6c5e-2e40-4765-a693-97208e19b09b" />
+
+
+
+---
+
+## Transbordo de Tarefas  
+
+Durante o desenvolvimento, algumas histórias **não foram concluídas dentro da mesma Sprint** e precisaram ser transferidas para a Sprint seguinte.  
+
+> Alguns módulos tipo de Pagamento , Gestão e acompanhamento do estacionamento  demandaram  ajustes adicionais e acabou transbordando da Sprint 2 para a Sprint 3 e da Sprint 3 para a Sprint 4. 
+
+Esse comportamento é comum em projetos ágeis e foi devidamente registrado no Jira, preservando a rastreabilidade do planejamento.  
+
+---
+
+
