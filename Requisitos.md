@@ -33,7 +33,7 @@ As histórias foram levantadas a partir dos épicos definidos no Jira e represen
 - O sistema deve funcionar nos principais **navegadores modernos** (Chrome, Edge, Firefox).  
 
 
-## Status das Histórias (Sprint Reviews com a Professora)
+## Status das Histórias 
 
 
 
