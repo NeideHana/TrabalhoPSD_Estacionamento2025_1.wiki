@@ -10,3 +10,9 @@ Nosso projeto foi estruturado com base na arquitetura MVC (Model-View-Controller
 
 Essa arquitetura foi escolhida para atender com clareza às necessidades do cliente e agilizar o desenvolvimento. Como cada camada atua de modo independente, foi possível trabalhar em paralelo — evoluindo a interface, ajustando regras ou refinando a lógica de controle sem interromper outras frentes.
 Além disso, a arquitetura MVC facilita muito a organização e a manutenção do código. Novas funcionalidades podem ser integradas de forma modular, e testes podem ser realizados camada por camada, assegurando qualidade e confiabilidade em cada etapa.
+
+# Projeto de Componentes 
+
+
+
+# Propriedades e princípios de Projeto
