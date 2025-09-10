@@ -129,7 +129,46 @@ Coordena o carregamento de todos os componentes
 
 ## UML
 
-<img width="200" height="200" alt="DiagramaUML2" src="https://github.com/user-attachments/assets/6917550a-3d60-4b66-b689-482d4485ddcf"/>
++-----------------------------------------------------------------------+
+|                             Estacionamento MVC                        |
++-----------------------------------------------------------------------+
+|                                                                       |
+|  +---------------------+      +-------------------+      +----------+ |
+|  |        View         |      |    Controller     |      |   Model  | |
+|  +---------------------+      +-------------------+      +----------+ |
+|  | - Menu              |      | - CadastroCliente |      | - Cliente| |
+|  | - Cabeçalho         |<---->|   Controller      |<---->|   (abs)  | |
+|  | - StatusTupla       |      | - Pagamento       |      | - Horista| |
+|  | - Tabelas           |      |   Controller      |      | - Diaris.| |
+|  +---------------------+      | - Relatorio       |      | - Semanis| |
+|                               |   Controller      |      | - Mensal.| |
+|  +---------------------+      | - Veiculo         |      +----------+ |
+|  |     View Helper     |      |   Controller      |                   |
+|  +---------------------+      +-------------------+      +----------+ |
+|  | - Designs          |                             |    | Estaciona.| |
+|  | - Janelas          |                             |    +----------+ |
+|  | - Imagens          |                             |    | - Clientes| |
+|  | - Tabelas          |                             |    |   Associ. | |
+|  +---------------------+                            |    | - Pagament| |
+|                                                     |    | - Relat.D.| |
+|  +---------------------+      +-------------------+ |    | - Relat.M.| |
+|  |       DAO           |      |      Service      | |    | - Relatório|
+|  +---------------------+      +-------------------+ |    | - Ticket  | |
+|  | - BaseDAO          |<---->| - Estacionamento  | |    | - Vagas   | |
+|  | - ClienteDAO       |      |   Service         | |    +----------+ |
+|  | - PagamentoDAO     |      | - Business        | |                 |
+|  | - RelatorioDAO     |      |   Exception       | |    +----------+ |
+|  | - VagaDAO          |      +-------------------+ |    | Veiculo  | |
+|  | - VeiculoDAO       |                            |    +----------+ |
+|  +---------------------+                            |                 |
+|                                                     |    +----------+ |
+|  +---------------------+                            |    |   Util   | |
+|  |        Util         |                            |    +----------+ |
+|  +---------------------+                            |                 |
+|  | - Database Connector|<---------------------------|                 |
+|  +---------------------+                                              |
+|                                                                       |
++-----------------------------------------------------------------------+
 
 
 # Propriedades e princípios de Projeto
