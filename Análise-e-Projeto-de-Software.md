@@ -149,6 +149,335 @@ public class Semanista extends Cliente {
 
 Utilizamos Como banco de dados o SQL, que tem como principios ACID(Atomicidade, consistencia, isolamento e Durabilidade). Por se tratar de um software destinado a gerenciar todo um sistema de estacionamento, o banco de dados tem que ser confiavel, pois a integridade dos dados e também a sua veracidade são de suma importancia para a gestão do mesmo.
 
+## Propriedades
+
+Uma das propriedades do projeto foca no cadastro de usuarios e veiculos que serão associados aos seus proprietarios. Diante disso tem que se validar se o cliente já esta cadastrado e utilizando alguma vaga, essa validação é de suma importancia para que não ocorra duplicidade e que seja garantido a integridade dos dados. O cliente não tendo cadastro o mesmo é cadastrado e uma vaga e destinada para o mesmo.
+
+public class CadastroClienteController {
+
+    private cadCliente view;
+    private EstacionamentoService service;
+    private Veiculo veiculo;
+    private String tipoCliente;
+
+    public CadastroClienteController(cadCliente view, EstacionamentoService service, Veiculo veiculo, String tipoCliente) {
+        this.view = view;
+        this.service = service;
+        this.veiculo = veiculo;
+        this.tipoCliente = tipoCliente;
+    }
+
+    public void processarCadastro(String cpf, String nome, String telefone,
+            String placa, String modelo, String cor) {
+        try {
+            validarCampos(cpf, nome, telefone, placa, modelo, cor);
+
+            Veiculo veiculoCadastrado = (veiculo != null) ? veiculo : new Veiculo(placa, modelo, cor);
+
+            Cliente cliente = criarCliente(cpf, nome, telefone);
+
+            int numeroVaga = service.registrarEntrada(veiculoCadastrado, cliente);
+            service.salvarCliente(cliente);
+            view.mostrarSucesso("Cliente cadastrado e veículo estacionado na vaga: " + numeroVaga);
+            view.fecharJanela();
+
+        } catch (BusinessException e) {
+            view.mostrarErro("Erro no cadastro: " + e.getMessage());
+        } catch (Exception e) {
+            view.mostrarErro("Erro inesperado: " + e.getMessage());
+        }
+    }
+
+    private void validarCampos(String cpf, String nome, String telefone,
+            String placa, String modelo, String cor) throws BusinessException {
+
+        String cpfSemMascara = cpf.replaceAll("[^0-9]", "");
+        String telefoneSemMascara = telefone.replaceAll("[^0-9]", "");
+        
+        
+        if (cpfSemMascara.isEmpty() || nome.isEmpty() || telefoneSemMascara.isEmpty()
+                || placa.isEmpty() || modelo.isEmpty() || cor.isEmpty()) {
+            throw new BusinessException("Preencha todos os campos obrigatórios");
+        }
+
+        if (cpfSemMascara.length() != 11) {
+            throw new BusinessException("CPF deve ter 14 dígitos");
+        }
+
+        if (telefoneSemMascara.length() != 11) {
+            throw new BusinessException("Telefone deve ter 11 dígitos");
+        }
+
+        if (placa.length() != 7) {
+            throw new BusinessException("Placa deve ter 7 caracteres");
+        }
+
+    }
+
+    private Cliente criarCliente(String cpf, String nome, String telefone) throws BusinessException {
+        switch (tipoCliente) {
+            case "Mensalista":
+                return new Mensalista(nome, cpf, telefone, 300.0); // taxa mensal
+
+            case "Semanista":
+                return new Semanista(nome, cpf, telefone, 100.0); // taxa semanal
+
+            case "Diarista":
+                return new Diarista(nome, cpf, telefone, 50.0); // taxa diária
+
+            default:
+                throw new BusinessException("Tipo de cliente inválido: " + tipoCliente);
+        }
+    }
+
+    public void preencherDadosVeiculo() {
+        if (veiculo != null) {
+            view.setPlaca(veiculo.getPlaca());
+            view.setModelo(veiculo.getModelo());
+            view.setCor(veiculo.getCor());
+            view.bloquearCamposVeiculo(); // mantém os que foram inseridos no panel veículos.
+        }
+    }
+
+    public void cancelarCadastro() {
+        view.fecharJanela();
+    }
+
+}
+
+Outra propriedade é a de gerar o calculo para o pagamento, para isso é calculado o tempo de permanencia, e feito uma calculo de valor a ser pago.
+
+public class PagamentoController {
+    private Pagar view;
+    private EstacionamentoService service;
+    private PagamentoDAO pagamentoDAO;
+    private Veiculo veiculo;
+    private String placa;
+    public PagamentoController(Pagar view, EstacionamentoService service, String placa) {
+        this.view = view;
+        this.service = service;
+        this.pagamentoDAO = new PagamentoDAO();
+        this.placa = placa;
+        carregarDadosVeiculo(placa);
+    }
+
+    private void carregarDadosVeiculo(String placa) {
+        try {
+            this.veiculo = service.buscarVeiculoPorPlaca(placa);
+            if (veiculo != null) {
+                view.exibirDadosVeiculo(veiculo);
+                calcularValorTotal();
+            }
+        } catch (BusinessException e) {
+            view.mostrarErro("Erro ao carregar veículo: " + e.getMessage());
+        }
+    }
+
+    private void calcularValorTotal() {
+        if (veiculo != null && veiculo.getHoraEntrada() != null && veiculo.getHoraSaida() != null) {
+            long horas = Duration.between(veiculo.getHoraEntrada(), veiculo.getHoraSaida()).toHours();
+            double valorTotal = horas * 8.0; // R$ 8,00 por hora
+            
+            view.setTempoEstadia((int) horas);
+            view.setValorTotal(valorTotal);
+        }
+    }
+
+    public void processarPagamento(String formaPagamento, Double valorPago) {
+    try {
+        // ⬇️ DELEGA TUDO PARA O SERVICE QUE JÁ EXISTE!
+        Pagamento pagamento = service.processarPagamento(placa, formaPagamento, valorPago);
+        
+        // Mostrar resultado
+        String mensagem = "Pagamento processado com sucesso!";
+        if (pagamento.getTroco() > 0) {
+            mensagem += " Troco: R$ " + String.format("%.2f", pagamento.getTroco());
+        }
+        
+        view.mostrarSucesso(mensagem);
+        view.fecharJanela();
+        
+    } catch (BusinessException e) {
+        view.mostrarErro(e.getMessage());
+    }
+}
+
+O registro de entrada e saida é feito para que se tenha o controle de quantas vasgas estão ocupadas e quais são, e quantas vagas estão disponiveis e quais são.
+
+public VeiculoController(Veiculos view, EstacionamentoService service){
+       this.view = view;
+       this.service = service;
+   }
+   
+   public void processarEntradaVeiculo(String placa, String modelo, String cor, String tipoCliente) {
+        try {
+            Veiculo veiculo = new Veiculo(placa, modelo, cor);
+            
+            if ("Horista".equals(tipoCliente)) {
+                processarHorista(veiculo);
+            } else {
+                processarClienteAssinante(veiculo, tipoCliente);
+            }
+            
+        } catch (BusinessException e) {
+            view.mostrarErro("Erro ao processar entrada: " + e.getMessage());
+        }
+    }
+
+    private void processarHorista(Veiculo veiculo) throws BusinessException {
+        Cliente horista = new Horista();
+        int vaga = service.registrarEntrada(veiculo, horista);
+        view.mostrarSucesso("Veículo estacionado na vaga: " + vaga);
+        view.limparCamposEntrada();
+    }
+
+    private void processarClienteAssinante(Veiculo veiculo, String tipoCliente) throws BusinessException {
+        Cliente cliente = service.buscarClientePorVeiculo(veiculo.getPlaca());
+        
+        if (cliente != null) {
+            int vaga = service.registrarEntrada(veiculo, cliente);
+            view.mostrarSucesso("Cliente existente - Vaga: " + vaga);
+            view.limparCamposEntrada();
+        } else {
+            view.abrirCadastroCliente(veiculo, tipoCliente);
+        }
+    }
+
+    public void pesquisarVeiculoSaida(String placa) {
+        try {
+            Veiculo veiculo = service.buscarVeiculoPorPlaca(placa);
+            
+            if (veiculo != null) {
+                Cliente cliente = service.buscarClientePorVeiculo(placa);
+                view.preencherCamposSaida(veiculo, cliente);
+            } else {
+                view.mostrarAviso("Veículo não encontrado: " + placa);
+            }
+            
+        } catch (BusinessException e) {
+            view.mostrarErro("Erro na pesquisa: " + e.getMessage());
+        }
+    }
+
+    public void processarSaidaVeiculo(String placa) {
+    try {
+        // 1. Registrar apenas a saída (libera vaga, mas NÃO processa pagamento)
+        Pagamento dadosSaida = service.registrarSaida(placa);
+        
+        // 2. Verificar tipo de cliente
+        if (dadosSaida.getCliente() instanceof Horista) {
+            // Horista: precisa abrir tela de pagamento
+            view.abrirTelaPagamento(placa);
+            view.mostrarAviso("Abra a tela de pagamento para finalizar");
+            
+        } else {
+            // Clientes assinantes: pagamento já está contemplado na assinatura
+            view.mostrarSucesso("Saída registrada para cliente assinante");
+            view.limparCamposSaida();
+            
+            // ⬇️ OPcional: atualizar a tabela do pátio
+            if (view.getPatio() != null) {
+                view.getPatio().atualizarTabela();
+            }
+        }
+        
+    } catch (BusinessException e) {
+        view.mostrarErro("Erro ao registrar saída: " + e.getMessage());
+    }
+}
+}
+
+O relatorio e importante para o admistrador do estabelecimento para que o mesmo tenha controle de custos, de quantidade de usuarios. Esses relatorios são diarios e mensais contribuindo para que as melhores medidas sejam tomadas pelo proprietario.
+
+public class RelatorioController {
+
+    private RelatorioDAO relatorioDAO;
+    private EstacionamentoService service;
+
+    public RelatorioController(EstacionamentoService service) {
+        this.relatorioDAO = new RelatorioDAO();
+        this.service = service;
+    }
+
+    public void carregarRelatorioDiario(JTable tabDia) {
+        DefaultTableModel model = (DefaultTableModel) tabDia.getModel();
+        model.setRowCount(0); // Limpa a tabela
+
+        try {
+            relatorioDAO.buscarRelatorioDiario(model); // Preenche com dados
+            System.out.println("✅ Diário carregado: " + model.getRowCount() + " linhas");
+        } catch (SQLException e) {
+            System.out.println("❌ Erro: " + e.getMessage());
+        }
+    }
+
+    public void carregarRelatorioMensal(JTable tabMes) {
+        DefaultTableModel model = (DefaultTableModel) tabMes.getModel();
+        model.setRowCount(0);
+
+        try {
+            relatorioDAO.buscarRelatorioMensal(model);
+            System.out.println("✅ Mensal: " + model.getRowCount() + " linhas");
+        } catch (SQLException e) {
+            System.out.println("❌ Erro no mensal: " + e.getMessage());
+        }
+    }
+
+    public void carregarClientesAssociados(JTable tabClientes) {
+        DefaultTableModel model = (DefaultTableModel) tabClientes.getModel();
+        model.setRowCount(0);
+
+        try {
+            relatorioDAO.buscarClientesAssociados(model);
+            System.out.println("✅ Clientes: " + model.getRowCount() + " linhas");
+        } catch (SQLException e) {
+            System.out.println("❌ Erro nos clientes: " + e.getMessage());
+        }
+    }
+
+    // ⬇️ Mantenha os outros métodos auxiliares...
+    public double getTotalMensal() {
+        try {
+            return relatorioDAO.getTotalMensal();
+        } catch (SQLException e) {
+            return 0.0;
+        }
+    }
+
+    public double getTotalDiario() {
+        try {
+            return relatorioDAO.getTotalDiario();
+        } catch (SQLException e) {
+            return 0.0;
+        }
+    }
+
+    public int getTotalClientes() {
+        try {
+            return relatorioDAO.getTotalClientes();
+        } catch (SQLException e) {
+            return 0;
+        }
+    }
+
+    public String formatarValor(double valor) {
+        return String.format("R$ %.2f", valor);
+    }
+
+    // ⬇️ DEBUG SIMPLIFICADO
+    public void debugConexao() {
+        System.out.println("=== DEBUG CONEXÃO ===");
+        System.out.println("Total diário: " + getTotalDiario());
+        System.out.println("Total mensal: " + getTotalMensal());
+        System.out.println("Total clientes: " + getTotalClientes());
+    }
+}
+
+
+
+
+
+
 
 
 
