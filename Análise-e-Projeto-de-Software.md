@@ -129,7 +129,7 @@ Coordena o carregamento de todos os componentes
 
 ## UML
 
-<img width="200" height="200" alt="DiagramaUML2" src="https://github.com/user-attachments/assets/9ad573f7-3d17-4169-b07b-e4aa8f4e68b2" />
+<img width="200" height="200" alt="DiagramaUML2" src="https://github.com/user-attachments/assets/6917550a-3d60-4b66-b689-482d4485ddcf" />
 
 
 # Propriedades e princípios de Projeto
