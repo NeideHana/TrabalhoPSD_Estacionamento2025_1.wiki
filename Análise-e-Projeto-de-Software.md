@@ -13,7 +13,119 @@ Além disso, a arquitetura MVC facilita muito a organização e a manutenção d
 
 # Projeto de Componentes 
 
+## 📦 Camada Model (Modelo de Dados)
 
+### Pacote Modelo
+
+**Classe Cliente (abstrata)** - Representa o cliente base
+
+**Classes Especializadas:**
+
+**Horista** - Cliente que paga por hora
+
+**Diarista** - Cliente com plano diário
+
+**Semanista** - Cliente com plano semanal
+
+**Mensalista** - Cliente com plano mensal
+
+Cada tipo de cliente herda da classe base Cliente, representando as diferentes modalidades de uso do estacionamento.
+
+### Pacote Modelo.Estacionamento
+
+**ClientesAssociados - Controla a quantidade de clientes cadastrados**
+
+**Pagamento** - Gerencia os pagamentos (horistas pagam após uso, outros planos são antecipados)
+
+**RelatorioDiario** - Gera relatórios financeiros diários
+
+**RelatorioMensal** - Produz relatórios financeiros mensais
+
+**Relatorio** - Coordena a lógica de geração e armazenamento de relatórios
+
+**Ticket** - Gera código de barras para identificação de clientes horistas
+
+**Vagas** - Gerencia o controle de vagas (disponíveis/ocupadas) e atribuição
+
+### Pacote Modelo.Service
+
+**BusinessException** - Tratamento personalizado de erros e exceções
+
+**EstacionamentoService** - Classe principal que orquestra toda a automatização do processo
+
+### Pacote Modelo.Veiculo
+
+**Veiculo** - Gerencia todas as informações dos veículos estacionados
+
+Mantém relação direta com os clientes proprietários
+
+## 🎮 Camada Controller (Controladores)
+
+### Pacote Controladores
+
+**CadastroClienteController** - Intermedia o cadastro de clientes
+
+**PagamentoController** - Gerencia os processos de pagamento
+
+**RelatorioController** - Controla a geração de relatórios
+
+**VeiculoController** - Intermedia as operações com veículos
+
+Estes controladores atuam como intermediários entre a interface do usuário e a lógica de negócio.
+
+## 👁️ Camada View (Interface do Usuário)
+
+### Pacote View
+
+**Menu** - Interface principal de navegação
+
+**Cabeçalho** - Cabeçalho padrão das telas
+
+**StatusTupla** - Exibição de status e informações
+
+**Tabelas** - Componentes para exibição tabular de dados
+
+### Pacotes de Suporte à Interface
+
+**Designs** - Elementos visuais e estilização
+
+**Janelas** - Diversas telas e formulários do sistema
+
+**Imagens** - Arquivos de imagem utilizados na interface
+
+**Tabelas** - Geração dinâmica de tabelas de dados
+
+## 💾 Camada de Persistência de Dados
+
+### Pacote DAO (Data Access Object)
+
+**BaseDAO** - Classe base para operações de banco
+
+**ClienteDAO** - Operações com dados de clientes
+
+**PagamentoDAO** - Gestão de dados de pagamentos
+
+**RelatorioDAO** - Armazenamento de relatórios
+
+**VagaDAO** - Controle de dados de vagas
+
+**VeiculoDAO** - Operações com dados de veículos
+
+### Pacote Util
+
+Estabelece a comunicação entre o sistema e o banco de dados
+
+Fornece utilitários para operações de persistência
+
+## 🚀 Inicialização do Sistema
+
+### Classe Main
+
+Responsável pela inicialização de todo o sistema
+
+Ponto de entrada para interação do usuário
+
+Coordena o carregamento de todos os componentes
 
 # Propriedades e princípios de Projeto
 
