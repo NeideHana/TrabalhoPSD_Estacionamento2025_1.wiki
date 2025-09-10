@@ -109,6 +109,7 @@ public class Diarista extends Cliente {
 **O Polimorfirmo** é a capacidade de um objeto transmitir a mesma mensagem de formas diferentes e no projeto isso se configura atravs de Sobrescrita(Overriding), onde uma subclasses fornece uma implementação modificada para um metodos ja definido na sua superclasse. Isso esta bem definido nas classes cliente(superclasses) e semanista(subclasse).
 
 public abstract class Cliente {
+
     private String nome;
     private String cpf;
     private String telefone;
