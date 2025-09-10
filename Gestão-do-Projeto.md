@@ -28,4 +28,7 @@ O acompanhamento das tarefas foi feito no **Jira Software**, onde foram criados 
     
 ### Gráficos  
 
-<img width="1043" height="538" alt="image" src="https://github.com/user-attachments/assets/9f948590-e338-4043-bc5d-b0e45d619050" />
+Relatório de burnup
+
+<img width="1028" height="556" alt="image" src="https://github.com/user-attachments/assets/04602a6c-19a2-4345-b74a-2d060627111c" />
+
