@@ -1,5 +1,5 @@
 ![alt](url)
-# 🚗 Sistema de Estacionamento Inteligente Estaciona - Sempre
+# Sistema de Estacionamento Inteligente Estaciona-Sempre
 **Disciplina:** Processo de Desenvolvimento de Software – 2025/1 
 **Discentes:**  Bruna Teodoro 12311BSI323
                 Neide Hanaoka 12321BSI223
