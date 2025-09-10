@@ -14,51 +14,15 @@ O acompanhamento das tarefas foi feito no **Jira Software**, onde foram criados 
 ---
 
 
-## Sprints Realizadas
+## Números do Projeto  
 
-### Sprint 1
-- **Período:** [26/07/2025] a [04/08/2025]  
-- **Objetivo:** Configuração inicial do projeto, definição dos épicos e estruturação do primeiro backlog.  
-- **Entregas principais:**  
-  - Criação do repositório no GitHub.  
-  - Organização das primeiras histórias no Jira.  
-  - Configuração inicial do ambiente de desenvolvimento.  
-- **Status:**  Concluído  
-
-
-
-### Sprint 2
-- **Período:** [06/08/2025] a [15/08/2025]  
-- **Objetivo:** Implementação das funcionalidades de pagamento,  
-- **Entregas principais:**  
-  - Histórias: PG03-15, PG03-06.  
-  - Testes iniciais do módulo de pagamento.  
-- **Status:**  Concluído  
-
-
-
-### Sprint 3
-- **Período:** [18/08/2025] a [27/08/2025]  
-- **Objetivo:** Implementar gestão de vagas e início dos relatórios, 
-- **Entregas principais:**  
-  - Histórias PG03-  
+- **Data de Kick-off:** 25/07/2025 
+- **Total de Sprints:** 4
+- **Duração de cada Sprint:** 9 dias
+- **Total de Histórias/Tarefas Planejadas:** 12 
+- **Total de Concluídas:** 8 
+- **Cerimônias Realizadas:**  
+  - Sprint Planning  
+  - Daily Meetings  
+  - Sprint Review  
     
-- **Status:**  Parcialmente concluído (algumas histórias não finalizadas).  
-
-
-### Sprint Final (4)
-- **Período:** [30/08/2025] a [07/09/2025]  
-- **Objetivo:** Encerrar todas as do Sprint 4 e resolver pendências, finalizar relatórios e preparar a apresentação final.  
-- **Entregas principais:**  
-  - Conclusão das histórias PG03-11, PG03-12, PG03-13, PG03-14, PG03-47, PG03-17.  
-  - Finalização dos testes, Finalização do Relatório.  
-- **Status:**  Em andamento  
-
----
-
-
-
-
-
----
-
