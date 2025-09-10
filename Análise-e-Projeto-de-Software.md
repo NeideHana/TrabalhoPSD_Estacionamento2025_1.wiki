@@ -73,7 +73,6 @@ public class Veiculo {
 **A Herança** permite que subclasses(classe filha) herdem propriedades de uma superclasse classes mãe, E esse principio fica bem explicito em nosso código, pois as classes Horista, Diarista, Semanista e mensalista herdam caractéristicas da classe Cliente, o comando que explicita essa herança nesse caso e o extends.
 
 public abstract class Cliente {
-
     private String nome;
     private String cpf;
     private String telefone;
@@ -95,6 +94,7 @@ public abstract class Cliente {
 
 
 public class Diarista extends Cliente {
+
     private double taxaDiaria;
     private LocalDateTime dataValidade;
 
