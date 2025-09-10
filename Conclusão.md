@@ -6,4 +6,4 @@ Também foi muito interessante conhecer e usar ferramentas que até então não 
 
 Durante o desenvolvimento, enfrentamos outros desafios, especialmente para conciliar **frontend** e **backend**, e também para equilibrar as necessidades do cliente com as ferramentas que tínhamos à disposição. Mesmo com essas dificuldades, conseguimos chegar a um resultado bem próximo da realidade, e isso nos deu bastante motivação e aprendizado.  
 
-Além disto, mais do que entregar um sistema funcional, esse projeto nos proporcionou uma vivência prática de como é trabalhar em equipe, lidar com problemas reais e usar metodologias de desenvolvimento ágil. Sem dúvida, foi uma experiência que contribuiu muito para nossa formação acadêmica e para nossa preparação como futuros profissionais.
+Além disto, mais do que entregar um sistema funcional, esse projeto nos proporcionou uma vivência prática de como é trabalhar em equipe, lidar com problemas reais de fato e usar metodologias de desenvolvimento ágil. Sem dúvida, foi uma experiência que contribuiu muito para nossa formação acadêmica e para nossa preparação como futuros profissionais.
