@@ -56,3 +56,21 @@ Esse comportamento é comum em projetos ágeis e foi devidamente registrado no J
 ---
 
 
+## Backlog Inicial x Backlog Final  
+
+### Comparativo do Backlog  
+
+| História / Funcionalidade                | Planejado (Backlog Inicial) | Entregue (Backlog Final) |
+|------------------------------------------|-----------------------------|--------------------------|
+| Cadastro de vagas                        | ✔️                          | ✔️                       |
+| Controle de entrada e saída de veículos  | ✔️                          | ✔️                       |
+| Pagamento por hora                       | ✔️                          | ✔️                       |
+| Pagamento diário                         | ✔️                          | ✔️                       |
+| Pagamento mensal                         | ✔️                          | ✔️                       |
+| Pagamento semanal                        | ✔️                          | ✔️ (com ajustes extras)  |
+| Relatórios de ocupação                   | ✔️                          | ✔️                       |
+| Configuração inicial do sistema          | ✔️                          | ✔️                       |
+| Dump de dados cadastrais                 | ❌                          | ✔️ (nova melhoria)       |
+| Relatórios administrativos               | ✔️                          | ✔️                       |
+
+
