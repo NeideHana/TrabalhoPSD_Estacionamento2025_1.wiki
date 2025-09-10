@@ -60,10 +60,11 @@ Os requisitos não funcionais especificam restrições, padrões de qualidade e 
 
 
 ## Observações
-- Requisitos foram definidos no início do projeto e refinados ao longo das sprints.  
-- Novas necessidades identificadas durante o desenvolvimento foram adicionadas como novos requisitos (exemplo: RF07).  
 
 
+Os requisitos do sistema foram definidos e refinados de forma iterativa ao longo das Sprints, sempre alinhados às reuniões realizadas com o Cliente. Durante esse processo, analisamos atentamente suas necessidades e, a partir de ajustes e alterações graduais, foi possível evoluir a solução proposta.  
+
+Esse ciclo de revisão constante garantiu que o produto final estivesse alinhado às expectativas, resultando em uma entrega moderna e funcional, capaz de atender de maneira eficaz às demandas apresentadas pelo Cliente.  
 
 
 
