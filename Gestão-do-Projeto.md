@@ -28,7 +28,12 @@ O acompanhamento das tarefas foi feito no **Jira Software**, onde foram criados 
     
 ### Gráficos  
 
-Relatório de burnup
+**Relatório de burnup**
 
 <img width="1028" height="556" alt="image" src="https://github.com/user-attachments/assets/04602a6c-19a2-4345-b74a-2d060627111c" />
+
+**Gráfico de burndown do sprint**
+
+<img width="1058" height="553" alt="image" src="https://github.com/user-attachments/assets/22a74ffd-bba4-44c4-8441-cbdc79e06ce9" />
+
 
