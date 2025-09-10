@@ -17,11 +17,11 @@ Além disso, a arquitetura MVC facilita muito a organização e a manutenção d
 
 # Propriedades e princípios de Projeto
 
-## Principios
+## Princípios
 
-O projeto tem como um dos seu principais principios a **Programação Orientada a Objeto**, que tem como bases conceituais o encapsulamento, herança, polimorfirmo e abstração. Focamos em abstrar o maximo de caracteristicas e comportamentos, para que o codigo fosse eficiente, focando sempre nos detalhes essesciais e ignorando detalhes irrelevantes.
+O projeto tem como um dos seu principais princípios a **Programação Orientada a Objeto**, que tem como bases conceituais o encapsulamento, herança, polimorfismo e abstração. Focamos em abstrair o máximo de características e comportamentos, para que o código fosse eficiente, focando sempre nos detalhes essenciais e ignorando detalhes irrelevantes.
 
-** O Encapsulamento** visa agrupar os dados e metodos que manipula esses dados em uma unica unidade, fazendo com que os dados principais estejam escondidos e o acessos a eles sejam feitos por meio de interfaces publicas(gets e sets). Abaixo temos uma demonstração de encapsulamento da classe veiculodo do projeto.
+** O Encapsulamento** visa agrupar os dados e métodos que manipula esses dados em uma única unidade, fazendo com que os dados principais estejam escondidos e o acessos a eles sejam feitos por meio de interfaces publicas(gets e sets). Abaixo temos uma demonstração de encapsulamento da classe veiculo do projeto.
 
 public class Veiculo {
     private String placa;
@@ -107,7 +107,7 @@ public class Diarista extends Cliente {
     ...
 }
 
-**O Polimorfirmo** é a capacidade de um objeto transmitir a mesma mensagem de formas diferentes e no projeto isso se configura atravs de Sobrescrita(Overriding), onde uma subclasses fornece uma implementação modificada para um metodos ja definido na sua superclasse. Isso esta bem definido nas classes cliente(superclasses) e semanista(subclasse).
+**O Polimorfismo** é a capacidade de um objeto transmitir a mesma mensagem de formas diferentes e no projeto isso se configura através de Sobrescrita(Overriding), onde uma subclasses fornece uma implementação modificada para um métodos já definido na sua superclasse. Isso esta bem definido nas classes cliente(superclasses) e semanista(subclasse).
 
 public abstract class Cliente {
 
@@ -147,11 +147,11 @@ public class Semanista extends Cliente {
     ...
 }
 
-Utilizamos Como banco de dados o SQL, que tem como principios ACID(Atomicidade, consistencia, isolamento e Durabilidade). Por se tratar de um software destinado a gerenciar todo um sistema de estacionamento, o banco de dados tem que ser confiavel, pois a integridade dos dados e também a sua veracidade são de suma importancia para a gestão do mesmo.
+Utilizamos Como banco de dados o SQL, que tem como princípios ACID(Atomicidade, consistência, isolamento e Durabilidade). Por se tratar de um software destinado a gerenciar todo um sistema de estacionamento, o banco de dados tem que ser confiável, pois a integridade dos dados e também a sua veracidade são de suma importância para a gestão do mesmo.
 
 ## Propriedades
 
-Uma das propriedades do projeto foca no cadastro de usuarios e veiculos que serão associados aos seus proprietarios. Diante disso tem que se validar se o cliente já esta cadastrado e utilizando alguma vaga, essa validação é de suma importancia para que não ocorra duplicidade e que seja garantido a integridade dos dados. O cliente não tendo cadastro o mesmo é cadastrado e uma vaga e destinada para o mesmo.
+Uma das propriedades do projeto foca no cadastro de usuários e veículos que serão associados aos seus proprietários. Diante disso tem que se validar se o cliente já esta cadastrado e utilizando alguma vaga, essa validação é de suma importância para que não ocorra duplicidade e que seja garantido a integridade dos dados. O cliente não tendo cadastro o mesmo é cadastrado e uma vaga e destinada para o mesmo.
 
 public class CadastroClienteController {
 
