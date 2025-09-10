@@ -59,7 +59,6 @@ O sistema contempla diferentes modalidades de clientes:
 <img width="478" height="171" alt="pag4" src="https://github.com/user-attachments/assets/a2818be8-98d0-4b1d-be6f-208df3abc360" />
 <img width="900" height="76" alt="sairHorista" src="https://github.com/user-attachments/assets/77b9cbf5-16cf-4f2e-9a29-bd1905c56679" />
 <img width="1000" height="510" alt="entrada-Associado" src="https://github.com/user-attachments/assets/782bcfdc-60ab-4c65-8fa6-852b32281171" />
-<img width="840" height="540" alt="cadastroCliente" src="https://github.com/user-attachments/assets/20251853-5fd1-4852-a097-a410edb25bc7" />
 <img width="1000" height="661" alt="conf-Associado" src="https://github.com/user-attachments/assets/609ffe68-bdcb-452c-8788-4b83a5724433" />
 <img width="900" height="69" alt="vagaOcupada" src="https://github.com/user-attachments/assets/f31785b2-12ef-4c8b-affe-0f190ff7fdd1" />
 
