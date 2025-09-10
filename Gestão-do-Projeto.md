@@ -26,3 +26,6 @@ O acompanhamento das tarefas foi feito no **Jira Software**, onde foram criados 
   - Daily Meetings  
   - Sprint Review  
     
+### Gráficos  
+
+<img width="1043" height="538" alt="image" src="https://github.com/user-attachments/assets/9f948590-e338-4043-bc5d-b0e45d619050" />
