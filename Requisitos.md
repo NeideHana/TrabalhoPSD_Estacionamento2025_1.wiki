@@ -4,36 +4,41 @@
 
 As histórias foram levantadas a partir dos épicos definidos no Jira e representam as principais funcionalidades do sistema.
 
-### Épico 1 – Pagamento
 
-- **PG03-12**: Como usuário, gostaria de fazer o pagamento.
-- **PG03-14**: Como administrador do estacionamento, gostaria de ter um relatório de caixa a cada semana.
-- **PG03-06**: Como administrador do estacionamento gostaria de fazer o registro de entrada do veículo.
-- **PG03-11**: Como administrador do estacionamento, gostaria de registrar a saída do veículo com o cálculo gerado.  
+ # Requisitos do Sistema
 
-### Épico 2 – Gestão e acompanhamento do estacionamento
+## Requisitos Funcionais (RF)
+Os requisitos funcionais descrevem as funcionalidades que o sistema deve oferecer.  
 
-- **PG03-17**: Como administrador, desejo acompanhar o negócio do estacionamento por meio de relatórios e dashboard de gestão.
-- **PG03-47**: Como administrador do estacionamento, quero identificar horários de maior movimento.
-- **PG03-15**: Como administrador, quero ter clientes diários, semanalistas e mensalistas. 
-  
-
-### Épico 3 – Gestão de vagas
-
-- **PG03-13**: Como usuário, gostaria de saber quantas vagas estão disponíveis. 
-- **PG03-13**: Como usuário, gostaria de saber quantas vagas estão disponíveis.  
+- **RF01** – O sistema deve permitir o **cadastro de vagas**.  
+- **RF02** – O sistema deve controlar a **entrada e saída de veículos**.  
+- **RF03** – O sistema deve oferecer opção de **pagamento por hora**.  
+- **RF04** – O sistema deve oferecer opção de **pagamento diário**.
+- **RF05** - O sistema deve oferecer opção de **pagamento semanal**
+- **RF06** - O sistema deve oferecer opção de **pagamento mensal**  
+- **RF07** – O sistema deve gerar **relatórios de ocupação**.  
+- **RF08** – O sistema deve permitir a **configuração inicial** (parâmetros básicos do estacionamento).  
+- **RF09** – O sistema deve gerar Relatórios administrativos**.  
 
 ---
 
-## Requisitos Não Funcionais
-   
-- A aplicação deve estar disponível **24 horas por dia, 7 dias por semana**.  
-- O banco de dados deve garantir **integridade e segurança** das informações.  
-- A interface deve ser **intuitiva e de fácil uso**, que seja acessível principalmente para usuários não técnicos.  
-- O sistema deve funcionar nos principais **navegadores modernos** (Chrome, Edge, Firefox).  
+## Requisitos Não Funcionais (RNF)
+Os requisitos não funcionais especificam restrições, padrões de qualidade e características técnicas do sistema.  
+
+- **RNF01** – O sistema deve estar disponível **24 horas por dia**.  
+- **RNF02** – A interface deve ser **responsiva**, adaptando-se a diferentes dispositivos.  
+- **RNF03** – O sistema deve utilizar **banco de dados relacional** para persistência.  
+- **RNF04** – O sistema deve funcionar nos principais **navegadores modernos** (Chrome, Edge, Firefox).  
+- **RNF05** – A interface deve ser **intuitiva e de fácil uso**, que seja acessível principalmente para usuários não técnicos.  
 
 
-## Status das Histórias 
+---
+
+
+## Observações
+- Requisitos foram definidos no início do projeto e refinados ao longo das sprints.  
+- Novas necessidades identificadas durante o desenvolvimento foram adicionadas como novos requisitos (exemplo: RF07).  
+
 
 
 
