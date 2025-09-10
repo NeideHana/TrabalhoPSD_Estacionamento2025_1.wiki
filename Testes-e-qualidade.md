@@ -1,0 +1,5 @@
+Os testes de funcionamento e qualidade do Software foram feitos de duas formas:
+A primeira na construção de um banco de dados com as tabelas necessárias armazenando os registros feitos na interface gráfica. Dessa forma o software não se tornou dependente de arrayLists ou dados eram perdidos a cada reinício do programa, assim dando um fluxo mais realista ao propósito de armazenar informações de clientes associados, sem a necessidade de fazer o cadastro a cada novo pedido para estacionar.
+
+# 
+A segunda forma foi relevante para testar a parte de relatórios informativos que são a garantia do cliente em entender como estão seu caixa, seu movimento e se há uma adesão dos usuários em se associar ao convênio de estacionamento. Um preenchimento manual do banco de dados, usando a linguagem sql, garantiu que as interação banco e software acontece e as tabelas mostram dados armazenados. 
