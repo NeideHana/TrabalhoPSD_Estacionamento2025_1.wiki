@@ -4,6 +4,30 @@
 
 As histórias foram levantadas a partir dos épicos definidos no Jira e representam as principais funcionalidades do sistema.
 
+##Épico e Histórias
+
+### Épico 1 – Pagamento
+
+- **PG03-12**: Como usuário, gostaria de fazer o pagamento.
+- **PG03-14**: Como administrador do estacionamento, gostaria de ter um relatório de caixa a cada semana.
+- **PG03-06**: Como administrador do estacionamento gostaria de fazer o registro de entrada do veículo.
+- **PG03-11**: Como administrador do estacionamento, gostaria de registrar a saída do veículo com o cálculo gerado.  
+
+### Épico 2 – Gestão e acompanhamento do estacionamento
+
+- **PG03-17**: Como administrador, desejo acompanhar o negócio do estacionamento por meio de relatórios e dashboard de gestão.
+- **PG03-47**: Como administrador do estacionamento, quero identificar horários de maior movimento.
+- **PG03-15**: Como administrador, quero ter clientes diários, semanalistas e mensalistas. 
+  
+
+### Épico 3 – Gestão de vagas
+
+- **PG03-13**: Como usuário, gostaria de saber quantas vagas estão disponíveis. 
+- **PG03-13**: Como usuário, gostaria de saber quantas vagas estão disponíveis.  
+
+---
+
+
 
  # Requisitos do Sistema
 
