@@ -72,5 +72,8 @@ Esse comportamento é comum em projetos ágeis e foi devidamente registrado no J
 | Configuração inicial do sistema          | ✔️                          | ✔️                       |
 | Dump de dados cadastrais                 | ❌                          | ✔️ (nova melhoria)       |
 | Relatórios administrativos               | ✔️                          | ✔️                       |
+| Usuário poder ver vagas disponíveis      | ✔️                          | ❌ (dinâmica do desktop) |
+| Identificar horários de maior movimento  | ✔️                          | ❌ (Não implementado)    |
+
 
 
