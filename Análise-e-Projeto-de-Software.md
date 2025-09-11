@@ -129,46 +129,10 @@ Coordena o carregamento de todos os componentes
 
 ## UML
 
-+-----------------------------------------------------------------------+
-|                             Estacionamento MVC                        |
-+-----------------------------------------------------------------------+
-|                                                                       |
-|  +---------------------+      +-------------------+      +----------+ |
-|  |        View         |      |    Controller     |      |   Model  | |
-|  +---------------------+      +-------------------+      +----------+ |
-|  | - Menu              |      | - CadastroCliente |      | - Cliente| |
-|  | - Cabeçalho         |<---->|   Controller      |<---->|   (abs)  | |
-|  | - StatusTupla       |      | - Pagamento       |      | - Horista| |
-|  | - Tabelas           |      |   Controller      |      | - Diaris.| |
-|  +---------------------+      | - Relatorio       |      | - Semanis| |
-|                               |   Controller      |      | - Mensal.| |
-|  +---------------------+      | - Veiculo         |      +----------+ |
-|  |     View Helper     |      |   Controller      |                   |
-|  +---------------------+      +-------------------+      +----------+ |
-|  | - Designs          |                             |    | Estaciona.| |
-|  | - Janelas          |                             |    +----------+ |
-|  | - Imagens          |                             |    | - Clientes| |
-|  | - Tabelas          |                             |    |   Associ. | |
-|  +---------------------+                            |    | - Pagament| |
-|                                                     |    | - Relat.D.| |
-|  +---------------------+      +-------------------+ |    | - Relat.M.| |
-|  |       DAO           |      |      Service      | |    | - Relatório|
-|  +---------------------+      +-------------------+ |    | - Ticket  | |
-|  | - BaseDAO          |<---->| - Estacionamento  | |    | - Vagas   | |
-|  | - ClienteDAO       |      |   Service         | |    +----------+ |
-|  | - PagamentoDAO     |      | - Business        | |                 |
-|  | - RelatorioDAO     |      |   Exception       | |    +----------+ |
-|  | - VagaDAO          |      +-------------------+ |    | Veiculo  | |
-|  | - VeiculoDAO       |                            |    +----------+ |
-|  +---------------------+                            |                 |
-|                                                     |    +----------+ |
-|  +---------------------+                            |    |   Util   | |
-|  |        Util         |                            |    +----------+ |
-|  +---------------------+                            |                 |
-|  | - Database Connector|<---------------------------|                 |
-|  +---------------------+                                              |
-|                                                                       |
-+-----------------------------------------------------------------------+
+![1-c8d2da22](https://github.com/user-attachments/assets/485b231a-7723-49b6-97d9-0ebf1e17c7f0)
+
+
+![1-2858c52c](https://github.com/user-attachments/assets/36c31943-b83f-4f03-b6d7-9412b8c274b4)
 
 
 # Propriedades e princípios de Projeto
