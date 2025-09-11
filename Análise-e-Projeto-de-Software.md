@@ -132,7 +132,7 @@ Coordena o carregamento de todos os componentes
 ![1-c8d2da22](https://github.com/user-attachments/assets/485b231a-7723-49b6-97d9-0ebf1e17c7f0)
 
 
-![1-2858c52c](https://github.com/user-attachments/assets/36c31943-b83f-4f03-b6d7-9412b8c274b4)
+![1-1779ddff](https://github.com/user-attachments/assets/c1f10d03-ac28-4664-9257-bbb5e128af7b)
 
 
 # Propriedades e princípios de Projeto
